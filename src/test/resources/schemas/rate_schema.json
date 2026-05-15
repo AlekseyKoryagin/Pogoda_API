@@ -8,15 +8,17 @@
     "scale"
   ],
   "properties": {
-    "amound": {
+    "amount": {
       "type": "string",
       "pattern": "^\\d+,\\d{4}$"
     },
     "grow": {
-      "type": "integer"
+      "type": "integer",
+      "pattern": "^(?:-1|0|1)$"
     },
     "scale": {
-      "type": "integer"
+      "type": "integer",
+      "pattern": "\\s*(?:[1-9]|[1-9]\\d{1,3}|10000)"
     }
   }
 }
