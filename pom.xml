@@ -16,6 +16,7 @@
         <testng.version>7.11.0</testng.version>
         <slf4j.version>2.0.16</slf4j.version>
         <json-schema-validator.version>6.0.0</json-schema-validator.version>
+        <lombok.version>1.18.42</lombok.version>
     </properties>
 
     <dependencies>
@@ -38,6 +39,11 @@
             <groupId>io.rest-assured</groupId>
             <artifactId>json-schema-validator</artifactId>
             <version>${json-schema-validator.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+            <version>${lombok.version}</version>
         </dependency>
     </dependencies>
 
